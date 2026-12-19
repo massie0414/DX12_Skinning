@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.aps
+ipch/
+
+# ビルド出力（シェーダーの生成ヘッダーも obj/ に出力される）
+bin/
+obj/
+x64/
+Debug/
+Release/
+
+# アプリが保存するスクリーンショット
+screenshot_*.png
